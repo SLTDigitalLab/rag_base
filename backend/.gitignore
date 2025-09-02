@@ -1,0 +1,37 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+vectorstore/
+data/
+doctors/
+
+# Test / Coverage Reports
+.tox/
+.nox/
+.coverage
+.cache
+*.py,cover
+.pytest_cache/
+
+# IDE files (VSCode)
+.vscode/
+
+# System files (macOS/Windows)
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.env
+
+# Logs
+*.log
